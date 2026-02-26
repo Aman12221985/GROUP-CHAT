@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960455632635",
+    "project_id": "groupchat-c4acd",
+    "storage_bucket": "groupchat-c4acd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960455632635:android:85fef0597c711e15ac725e",
+        "android_client_info": {
+          "package_name": "com.example.groupchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbjGRwq6FaZdC1ct6CbQ1PZ2vUQW3lMPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "$uid === auth.uid"
+      }
+    },
+    "groups": {
+      ".read": "auth != null",
+      "$groupId": {
+        ".write": "auth != null",
+        ".validate": "newData.hasChildren(['groupId', 'groupName', 'creatorUserId', 'memberUserIds', 'createdAt'])"
+      }
+    },
+    "messages": {
+      "$groupId": {
+        ".read": "auth != null",
+        "$messageId": {
+          ".write": "auth != null",
+          ".validate": "newData.hasChildren(['messageId', 'groupId', 'senderId', 'senderName', 'content', 'timestamp'])"
+        }
+      }
+    },
+    "groupMembers": {
+      "$groupId": {
+        ".read": "auth != null",
+        "$userId": {
+          ".write": "auth != null"
+        }
+      }
+    },
+    "userGroups": {
+      "$uid": {
+        ".read": "$uid === auth.uid",
+        ".write": "$uid === auth.uid"
+      }
+    }
+  }
+}
